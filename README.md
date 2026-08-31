@@ -1,3 +1,5 @@
+
+
 # TensorRT_Deploy
 TRT's likely the fastest way to run a Deep learning model on NVIDIA GPUs.  ^ . ^
 ---
@@ -11,6 +13,6 @@ TRT's likely the fastest way to run a Deep learning model on NVIDIA GPUs.  ^ . ^
 + torch 1.8.1+cu111
 ---
 ## Updates
-+ 2022/09/05 RealESRGAN_Quantization -> QAT and PTQ
++ 2022/09/05 Real-ESRGAN_Quantization -> QAT and PTQ
 + 2022/07/10 RealESRGAN_TRT -> TRT infer, support Int8 quantization PTQ by TRT.
 + 2022/06/28 RealESRGAN_TRT -> TRT infer, support dynamic shape.
